@@ -1,0 +1,5 @@
+[
+  { "id": "alpha", "name": "Alpha sensor" },
+  { "id": "beta", "name": "Beta gateway" },
+  { "id": "gamma", "name": "Gamma logger" }
+]

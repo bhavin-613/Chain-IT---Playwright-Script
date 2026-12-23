@@ -1,0 +1,195 @@
+:root {
+  --ink-900: #14202b;
+  --ink-600: #4a5967;
+  --ink-500: #66737f;
+  --ink-200: #dde3e9;
+  --ink-100: #eef1f4;
+  --green-500: #5aa33a;
+  --green-600: #3d8a35;
+  --bg: #f4f6f8;
+}
+
+* { box-sizing: border-box; }
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  background: var(--bg);
+  color: var(--ink-900);
+  -webkit-font-smoothing: antialiased;
+}
+
+/*
+ * The verification SDK container (.hosted-ui-embed) is "flex: 1" and expects a parent with a real
+ * height. Without this chain the container collapses and the face scan shows as a thin strip.
+ * viewport (dvh) -> #root -> .action-layout -> .action-stage -> SDK container.
+ */
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.action-layout {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Room for the SDK's fixed "Sandbox Mode" banner (about 30px tall). */
+.action-layout--sandbox {
+  padding-top: 30px;
+}
+
+/* ---------- Header ---------- */
+.action-header {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 56px;
+  padding: 0 20px;
+  background: #fff;
+  border-bottom: 1px solid var(--ink-200);
+}
+
+.action-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink-900);
+}
+
+.action-brand__logo {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  color: #fff;
+  background: linear-gradient(160deg, #3d8a35, #1f5e45);
+}
+
+.action-secure {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #2f6f2a;
+  background: #e8f4e2;
+  border-radius: 999px;
+}
+
+/* ---------- Stage: the SDK fills this whole area ---------- */
+.action-stage {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: #fff;
+}
+
+.action-stage > .hosted-ui-embed {
+  flex: 1;
+  min-height: 0;
+}
+
+/*
+ * Form-style SDK screens (phone, OTP, consent, instructions) read poorly at 1400px wide, so they
+ * get a centered column. Any screen that contains the face / ID scan widget is left alone and
+ * keeps the full stage, which is what the face scan needs.
+ */
+.action-stage .hosted-ui-embed .hosted-auth-root .hosted-auth-screen:not(:has(.hosted-auth-id-scan-widget)) {
+  width: 100%;
+  max-width: 480px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+
+/* Sign-in / OTP cards use this inner wrapper for their width. */
+.action-stage .hosted-ui-embed .hosted-auth-root .hosted-auth-card__inner {
+  width: 100%;
+  max-width: 420px;
+  margin-inline: auto;
+}
+
+/* ---------- Notices (missing code, errors) ---------- */
+.action-notice-wrap {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(800px 400px at 15% -10%, rgba(120, 200, 90, 0.2), transparent 60%),
+    radial-gradient(700px 400px at 100% 110%, rgba(40, 110, 160, 0.14), transparent 60%),
+    var(--bg);
+}
+
+.action-notice {
+  width: min(460px, 100%);
+  padding: 36px 32px;
+  text-align: center;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(20, 32, 43, 0.1), 0 2px 6px rgba(20, 32, 43, 0.05);
+}
+
+.action-notice__icon {
+  display: grid;
+  place-items: center;
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  color: #8a5a00;
+  background: #fff4d6;
+}
+
+.action-notice h1 { margin: 0 0 8px; font-size: 22px; letter-spacing: -0.2px; }
+.action-notice p { margin: 0; color: var(--ink-600); font-size: 15px; line-height: 1.55; }
+.action-notice code { padding: 1px 6px; background: var(--ink-100); border-radius: 5px; font-size: 13px; }
+
+/* ---------- Toast for completion / errors ---------- */
+.action-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 20px;
+  z-index: 20000;
+  transform: translateX(-50%);
+  max-width: min(520px, calc(100vw - 32px));
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: 550;
+  line-height: 1.4;
+  color: #fff;
+  background: #1d2a36;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  animation: toast-in 0.25s ease both;
+}
+.action-toast--ok { background: #2f6f2a; }
+.action-toast--error { background: #b3261e; }
+@keyframes toast-in {
+  from { opacity: 0; transform: translate(-50%, 8px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+@media (max-width: 520px) {
+  .action-header { height: 50px; padding: 0 14px; }
+  .action-secure span { display: none; }
+}

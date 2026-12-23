@@ -1,0 +1,16 @@
+{
+  "name": "QA Workflow 2026-12-07-12-49-32",
+  "folder": "WorkFlow Automation",
+  "orgName": "Stark Industries",
+  "savedAt": "2026-12-07T12:49:54.257Z",
+  "lastNumber": 33,
+  "reservedAt": "2026-12-11T13:22:18.446Z",
+  "lastCreated": {
+    "name": "Schedule trigger - mail 32",
+    "folder": "WorkFlow Automation",
+    "orgName": "Stark Industries",
+    "email": "bhavin.thakkar@esparkbizmail.com",
+    "schedule": "2026-12-11 18:51",
+    "savedAt": "2026-12-11T13:21:08.959Z"
+  }
+}

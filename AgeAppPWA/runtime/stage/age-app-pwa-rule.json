@@ -1,0 +1,58 @@
+{
+  "name": "Age PWA Dummy 7ltvy2",
+  "description": "Age PWA Dummy verification 7ltvy2",
+  "product": "Age App",
+  "folder": "QA Automation",
+  "orgName": "Apple",
+  "groups": [
+    [
+      {
+        "attribute": "First Name",
+        "operator": "Contains",
+        "comparisonType": "Static Value",
+        "value": "Richard",
+        "valueKind": "text"
+      },
+      {
+        "attribute": "Last Name",
+        "operator": "Contains",
+        "comparisonType": "Static Value",
+        "value": "Reyes",
+        "valueKind": "text"
+      },
+      {
+        "attribute": "Age",
+        "operator": "Greater Than",
+        "comparisonType": "Static Value",
+        "value": "18",
+        "valueKind": "option"
+      }
+    ],
+    [
+      {
+        "attribute": "Sex",
+        "operator": "Contains",
+        "comparisonType": "Static Value",
+        "value": "Male",
+        "valueKind": "auto"
+      },
+      {
+        "attribute": "BeingID Level",
+        "operator": "Equals",
+        "comparisonType": "Static Value",
+        "value": "Level 5",
+        "valueKind": "option"
+      }
+    ]
+  ],
+  "eventName": "Age PWA Dummy Event 7ltvy2",
+  "sharedAttributes": [
+    "Age",
+    "BeingID Level",
+    "First Name",
+    "Last Name",
+    "Sex"
+  ],
+  "consent": "Rejected",
+  "savedAt": "2026-12-22T13:41:12.647Z"
+}

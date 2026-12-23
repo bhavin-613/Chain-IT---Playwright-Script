@@ -1,0 +1,175 @@
+{
+  "runId": 17988,
+  "flows": [
+    {
+      "title": "True rule",
+      "ruleName": "Age PWA QA vcoj57",
+      "eventName": "Age PWA QA Event vcoj57",
+      "reportName": "Age PWA QA Report vcoj57",
+      "scanResult": "Approved",
+      "reportResult": "Passed",
+      "startDate": "12/22/2026",
+      "endDate": "12/25/2026",
+      "groups": [
+        [
+          {
+            "attribute": "First Name",
+            "operator": "Contains",
+            "comparisonType": "Static Value",
+            "value": "Richard",
+            "valueKind": "text"
+          },
+          {
+            "attribute": "Last Name",
+            "operator": "Contains",
+            "comparisonType": "Static Value",
+            "value": "Reyes",
+            "valueKind": "text"
+          },
+          {
+            "attribute": "Age",
+            "operator": "Greater Than",
+            "comparisonType": "Static Value",
+            "value": "18",
+            "valueKind": "option"
+          }
+        ],
+        [
+          {
+            "attribute": "Sex",
+            "operator": "Contains",
+            "comparisonType": "Static Value",
+            "value": "Male",
+            "valueKind": "auto"
+          },
+          {
+            "attribute": "BeingID Level",
+            "operator": "Equals",
+            "comparisonType": "Static Value",
+            "value": "Level 5",
+            "valueKind": "option"
+          }
+        ]
+      ],
+      "audit": {
+        "who": {
+          "Presenter": "Apple",
+          "Presenter block": "Apple Presenter Apple 13th Street 47 W 13th St"
+        },
+        "what": {
+          "QR image": "Shown",
+          "Transaction Ref Number": "b43f1f44-5247-4e77-9291-0ea61cec859c",
+          "Event Name": "Age PWA QA Event vcoj57",
+          "Transaction Status": "Passed",
+          "Wallet ID": "0x167d2CDD32F8A9aA5184CC4eC69b6f2a02FB22d2",
+          "Metadata Link": "https://ipfs.chainit.online/ipfs/bafkreiezztwerdwawitzbqaw4nx3uxbgw75d7bsr3aldiimumjth5bchae",
+          "Attributes evaluated": ""
+        },
+        "when": {
+          "Verified Event Check": "12/22/2026 07:03 PM",
+          "VDT Minted": "",
+          "Blockchain": "polygon",
+          "Status": "INITIALIZED",
+          "Owner Wallet ID": "0x167d2CDD32F8A9aA5184CC4eC69b6f2a02FB22d2",
+          "Token Type": "ERC-721"
+        },
+        "where": {
+          "Full Address": "Ahmedabad, Gujarat, India",
+          "Device Name": "Netscape",
+          "CDR": "Level D",
+          "IP Address": "103.215.158.90",
+          "Map": "Shown"
+        },
+        "bugs": [],
+        "reportOutput": "Age PWA QA Event vcoj57b43f1f44-5247-4e77-9291-0ea61cec859c12/22/2026, 7:03:52 PMNetscapeMap Link GPS CoordinatesPassedView Results",
+        "transactionId": "b43f1f44-5247-4e77-9291-0ea61cec859c",
+        "transactionDate": "12/22/2026, 7:03:52 PM"
+      }
+    },
+    {
+      "title": "Fail rule",
+      "ruleName": "Age PWA QA Fake wne0pa",
+      "eventName": "Age PWA QA Fake Event wne0pa",
+      "reportName": "Age PWA QA Fake Report wne0pa",
+      "scanResult": "Rejected",
+      "reportResult": "Failed",
+      "startDate": "12/22/2026",
+      "endDate": "12/25/2026",
+      "groups": [
+        [
+          {
+            "attribute": "First Name",
+            "operator": "Contains",
+            "comparisonType": "Static Value",
+            "value": "Henry",
+            "valueKind": "text"
+          },
+          {
+            "attribute": "Last Name",
+            "operator": "Contains",
+            "comparisonType": "Static Value",
+            "value": "Brooks",
+            "valueKind": "text"
+          },
+          {
+            "attribute": "Age",
+            "operator": "Greater Than",
+            "comparisonType": "Static Value",
+            "value": "60",
+            "valueKind": "option"
+          }
+        ],
+        [
+          {
+            "attribute": "Sex",
+            "operator": "Contains",
+            "comparisonType": "Static Value",
+            "value": "Female",
+            "valueKind": "auto"
+          },
+          {
+            "attribute": "BeingID Level",
+            "operator": "Greater Than",
+            "comparisonType": "Static Value",
+            "value": "Level 7",
+            "valueKind": "option"
+          }
+        ]
+      ],
+      "audit": {
+        "who": {
+          "Presenter": "Apple",
+          "Presenter block": "Apple Presenter Apple 13th Street 47 W 13th St"
+        },
+        "what": {
+          "QR image": "Shown",
+          "Transaction Ref Number": "4a9a9030-b7c3-4e1f-beba-f575632e6b8f",
+          "Event Name": "Age PWA QA Fake Event wne0pa",
+          "Transaction Status": "Failed",
+          "Wallet ID": "0x167d2CDD32F8A9aA5184CC4eC69b6f2a02FB22d2",
+          "Metadata Link": "https://ipfs.chainit.online/ipfs/bafkreidnl5cmtcyt43u4u64wklbvuudnugvtccsrjic4dc6en6n3vro4mq",
+          "Attributes evaluated": ""
+        },
+        "when": {
+          "Verified Event Check": "12/22/2026 07:07 PM",
+          "VDT Minted": "",
+          "Blockchain": "polygon",
+          "Status": "INITIALIZED",
+          "Owner Wallet ID": "0x167d2CDD32F8A9aA5184CC4eC69b6f2a02FB22d2",
+          "Token Type": "ERC-721"
+        },
+        "where": {
+          "Full Address": "Ahmedabad, Gujarat, India",
+          "Device Name": "Netscape",
+          "CDR": "Level D",
+          "IP Address": "103.215.158.90",
+          "Map": "Shown"
+        },
+        "bugs": [],
+        "reportOutput": "Age PWA QA Fake Event wne0pa4a9a9030-b7c3-4e1f-beba-f575632e6b8f12/22/2026, 7:07:11 PMNetscapeMap Link GPS CoordinatesFailedView Results",
+        "transactionId": "4a9a9030-b7c3-4e1f-beba-f575632e6b8f",
+        "transactionDate": "12/22/2026, 7:07:11 PM"
+      }
+    }
+  ]
+}

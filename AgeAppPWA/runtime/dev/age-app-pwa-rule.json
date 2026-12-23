@@ -1,0 +1,58 @@
+{
+  "name": "Age PWA Dummy bnny2c",
+  "description": "Age PWA Dummy verification bnny2c",
+  "product": "Age App",
+  "folder": "QA Automation",
+  "orgName": "OceanCare Research Institute",
+  "groups": [
+    [
+      {
+        "attribute": "First Name",
+        "operator": "Contains",
+        "comparisonType": "Static Value",
+        "value": "Marisa",
+        "valueKind": "text"
+      },
+      {
+        "attribute": "Last Name",
+        "operator": "Contains",
+        "comparisonType": "Static Value",
+        "value": "Bernheiser",
+        "valueKind": "text"
+      },
+      {
+        "attribute": "Age",
+        "operator": "Greater Than",
+        "comparisonType": "Static Value",
+        "value": "18",
+        "valueKind": "option"
+      }
+    ],
+    [
+      {
+        "attribute": "Sex",
+        "operator": "Contains",
+        "comparisonType": "Static Value",
+        "value": "Female",
+        "valueKind": "auto"
+      },
+      {
+        "attribute": "BeingID Level",
+        "operator": "Equals",
+        "comparisonType": "Static Value",
+        "value": "Level 5",
+        "valueKind": "option"
+      }
+    ]
+  ],
+  "eventName": "Age PWA Dummy Event bnny2c",
+  "sharedAttributes": [
+    "Age",
+    "BeingID Level",
+    "First Name",
+    "Last Name",
+    "Sex"
+  ],
+  "consent": "Rejected",
+  "savedAt": "2026-12-18T13:48:55.174Z"
+}

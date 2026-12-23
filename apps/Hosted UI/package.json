@@ -1,0 +1,51 @@
+{
+  "name": "chainit-hosted-ui-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run dev:development",
+    "dev:development": "concurrently \"npm run dev:server:development\" \"npm run dev:client:development\"",
+    "dev:staging": "concurrently \"npm run dev:server:staging\" \"npm run dev:client:staging\"",
+    "dev:production": "concurrently \"npm run dev:server:production\" \"npm run dev:client:production\"",
+    "dev:server": "node --watch server/index.mjs",
+    "dev:server:development": "set \"CHAIN_ENV_FILE=.env.development\"&& node --watch server/index.mjs",
+    "dev:server:staging": "set \"CHAIN_ENV_FILE=.env.staging\"&& node --watch server/index.mjs",
+    "dev:server:production": "set \"CHAIN_ENV_FILE=.env.production\"&& node --watch server/index.mjs",
+    "dev:client": "vite --host 0.0.0.0",
+    "dev:client:development": "vite --host 0.0.0.0 --mode development",
+    "dev:client:staging": "vite --host 0.0.0.0 --mode staging",
+    "dev:client:sandbox": "vite --host 0.0.0.0 --mode sandbox",
+    "dev:client:production": "vite --host 0.0.0.0 --mode production",
+    "build": "vite build",
+    "build:development": "vite build --mode development",
+    "build:staging": "vite build --mode staging",
+    "build:production": "vite build --mode production",
+    "start": "node server/index.mjs",
+    "check": "npm run build"
+  },
+  "dependencies": {
+    "@chainit-inc/hosted-ui": "^2.0.1-dev.1",
+    "@chainit-inc/hosted-ui-dev": "npm:@chainit-inc/hosted-ui@1.0.5-dev.8",
+    "@chainit-inc/hosted-ui-stage": "npm:@chainit-inc/hosted-ui@^1.0.11-staging.1",
+    "@chainit-inc/task-management-ui": "1.0.1-dev.2",
+    "@chainitservices/hosted-ui": "^1.0.8",
+    "@tanstack/react-query": "^5.90.21",
+    "axios": "^1.13.6",
+    "dotenv": "^16.6.1",
+    "express": "^5.1.0",
+    "http-proxy-middleware": "^3.0.5",
+    "jwt-decode": "^4.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-hook-form": "^7.66.0",
+    "react-plaid-link": "^5.0.0",
+    "uuid": "^11.1.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "concurrently": "^9.2.1",
+    "vite": "^5.4.19"
+  }
+}

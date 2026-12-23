@@ -1,0 +1,51 @@
+{
+  "name": "Age QA Fake udfhm5",
+  "description": "Age QA Fake verification udfhm5",
+  "product": "Age App",
+  "folder": "QA Automation",
+  "orgName": "OceanCare Research Institute",
+  "groups": [
+    [
+      {
+        "attribute": "First Name",
+        "operator": "Contains",
+        "comparisonType": "Static Value",
+        "value": "Henry",
+        "valueKind": "text"
+      },
+      {
+        "attribute": "Last Name",
+        "operator": "Contains",
+        "comparisonType": "Static Value",
+        "value": "Brooks",
+        "valueKind": "text"
+      },
+      {
+        "attribute": "Age",
+        "operator": "Greater Than",
+        "comparisonType": "Static Value",
+        "value": "60",
+        "valueKind": "option"
+      }
+    ],
+    [
+      {
+        "attribute": "Sex",
+        "operator": "Contains",
+        "comparisonType": "Static Value",
+        "value": "Male",
+        "valueKind": "auto"
+      },
+      {
+        "attribute": "BeingID Level",
+        "operator": "Greater Than",
+        "comparisonType": "Static Value",
+        "value": "Level 7",
+        "valueKind": "option"
+      }
+    ]
+  ],
+  "eventName": "Age QA Fake Event udfhm5",
+  "scanResult": "Rejected",
+  "savedAt": "2026-12-22T12:28:40.331Z"
+}

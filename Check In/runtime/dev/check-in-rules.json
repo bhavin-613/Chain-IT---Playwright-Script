@@ -1,0 +1,47 @@
+{
+  "rules": [
+    {
+      "name": "CheckIN QA vqyobt",
+      "description": "CheckIN QA verification vqyobt",
+      "product": "CheckIN",
+      "folder": "QA Automation",
+      "orgName": "OceanCare Research Institute",
+      "groups": [
+        [
+          {
+            "attribute": "Age",
+            "operator": "Greater Than",
+            "comparisonType": "Static Value",
+            "value": "18",
+            "valueKind": "option"
+          },
+          {
+            "attribute": "Sex",
+            "operator": "Contains",
+            "comparisonType": "Static Value",
+            "value": "Male",
+            "valueKind": "auto"
+          }
+        ],
+        [
+          {
+            "attribute": "BeingID Level",
+            "operator": "Equals",
+            "comparisonType": "Static Value",
+            "value": "Level 5",
+            "valueKind": "option"
+          },
+          {
+            "attribute": "Home Zip Code",
+            "operator": "Contains",
+            "comparisonType": "Static Value",
+            "value": "380001",
+            "valueKind": "text"
+          }
+        ]
+      ],
+      "eventName": "CheckIN QA vqyobt Event"
+    }
+  ],
+  "savedAt": "2026-12-09T05:59:39.529Z"
+}
